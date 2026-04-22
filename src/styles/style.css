@@ -1,0 +1,103 @@
+/* -------------------- Base Layout -------------------- */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f3f4;
+}
+
+.docs-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* -------------------- Toolbar -------------------- */
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 20px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.toolbar button {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toolbar button:hover {
+  background: #f5f5f5;
+}
+
+.tool-select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.page ul,
+.page ol {
+  list-style-position: inside;
+}
+
+/* -------------------- Editor + Paper -------------------- */
+
+.editor-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  overflow-y: auto;
+}
+
+.page {
+  width: 850px;
+  min-height: 1100px;
+  padding: 80px;
+  background: white;
+  border-radius: 2px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  outline: none;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* Heading Styles */
+.page h1 {
+  font-size: 32px;
+  margin-top: 25px;
+}
+
+.page h2 {
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.tool-btn {
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  background: #f5f5f5;
+  transition: 0.2s ease;
+}
+
+.tool-btn:hover {
+  background: #e8e8e8;
+}
+
+.tool-btn.active {
+  background: #d0e3ff;
+  border: 1px solid #3b82f6;
+  color: #1d4ed8;
+}
